@@ -1,0 +1,10 @@
+#.gitignore
+# Ignore Terraform state files (which contain secrets)
+*.tfstate
+*.tfstate.*
+
+# Ignore local variable files (which contain secrets)
+*.tfvars
+
+# Ignore local Terraform packages
+.terraform/
